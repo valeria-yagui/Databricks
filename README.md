@@ -1,6 +1,6 @@
-# Databricks Practice & Dashboards
+# Databricks Practice & Dashboard
 
-Hello and welcome to my Databricks repository.
+Hello and welcome to my Databricks repository!
 
 This repo contains practical queries and a dashboard layouts I’ve built to demonstrate proficiency with the platform.
 
@@ -20,9 +20,3 @@ I enjoy working with data and learning new tools and technologies.
 
 Feel free to connect with me on LinkedIn:  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valeria-yagui-nishii/)
-📬 Let's Connect!
-
-Thanks for stopping by! If you'd like to talk about data analysis, SQL, or potential opportunities, feel free to connect with me:
-
-* 💼 [LinkedIn](https://www.linkedin.com/in/your-linkedin-profile/) *(Replace with your actual link!)*
-* 🐙 [GitHub Profile](https://github.com/valeria-yagui)
